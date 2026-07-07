@@ -11,6 +11,12 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
+.env.*
+!.env.example
+
+# Senha SMTP do formulário (KingHost) — nunca versionar
+kinghost/smtp-config.local.php
 
 # Editor directories and files
 .vscode/*
