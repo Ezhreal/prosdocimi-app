@@ -40,10 +40,25 @@ export default function TestimonialBlock({
           <span className="testimonial-quote-mark">"</span>
           <div className="testimonial-content">
             <p className="testimonial-text">{current.quote}</p>
-            <p className="testimonial-author">{current.author}</p>
-            {current.company ? (
-              <p className="testimonial-company">{current.company}</p>
-            ) : null}
+            <div className="testimonial-meta">
+              {current.image && (
+                <img
+                  src={current.image}
+                  alt={current.author}
+                  className="testimonial-avatar"
+                />
+              )}
+              <div className="testimonial-meta-info">
+                <p className="testimonial-author">{current.author}</p>
+                {(current.role || current.company) && (
+                  <p className="testimonial-company">
+                    {current.role}
+                    {current.role && current.company ? ' • ' : ''}
+                    {current.company}
+                  </p>
+                )}
+              </div>
+            </div>
             <div className="testimonial-stars">
               {[1, 2, 3, 4, 5].map((i) => (
                 <Star key={i} size={18} fill="currentColor" />

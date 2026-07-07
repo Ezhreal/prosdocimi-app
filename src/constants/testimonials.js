@@ -1,57 +1,40 @@
+import pamellaImg from '../assets/images/depoimento-pamella.png';
+import sumayaImg from '../assets/images/depoimento-sumaya.png';
+import helessandraImg from '../assets/images/depoimento-helessandra.png';
+import julianaImg from '../assets/images/depoimento-juliana.png';
+
 /** Depoimentos de clientes e parceiros (Home e páginas de serviço). */
 export const TESTIMONIALS = [
   {
-    author: 'Flávio Paulino',
-    company: 'MRV Engenharia',
+    author: 'Pâmella Roberta',
+    role: 'Coordenadora de Controle de Qualidade',
+    company: 'DMC Construtora',
     quote:
-      'A Prosdocimi é nossa parceira estratégica na implantação nacional da metodologia BIM nas obras da MRV desde 2015.',
+      'Trabalhamos com a consultoria desde 2021 e pudemos acompanhar de perto o profissionalismo, comprometimento e amplo conhecimento nas áreas de Qualidade e Engenharia. A consultoria contribuiu significativamente para a evolução dos processos da construtora, trazendo melhorias que impactaram tanto a gestão da qualidade quanto as atividades executadas em obra.',
+    image: pamellaImg,
   },
   {
-    author: 'Farley Ornelas',
-    company: 'Novolar (Grupo Patrimar)',
+    author: 'Sumaya Alves',
+    role: '',
+    company: '',
     quote:
-      'Destacamos o atendimento técnico diferenciado, a capacidade de propor soluções de baixo custo e o comprometimento com os prazos.',
+      'É possível constatar sua capacidade técnica como engenheiro civil, tanto pelo conhecimento demonstrado na avaliação dos projetos, quanto nas suas considerações quanto aos processos construtivos e também o domínio que ele possui sobre as Normas Técnicas aplicáveis. Sua experiência e sua didática aplicadas deixam como legado a riqueza do conhecimento.',
+    image: sumayaImg,
   },
   {
-    author: 'Lucas Guimarães',
-    company: 'Ulisses Construtora',
+    author: 'Helessandra Fonseca',
+    role: '',
+    company: 'Vertra Engenharia',
     quote:
-      'Soluções inovadoras e econômicas que trouxeram agilidade e confiabilidade aos produtos e ao canteiro de obras.',
+      'Trabalhei junto ao Alexandre por 16 anos. Ele não foi apenas o meu consultor, mas sim um grande Mestre, que me ensinou o verdadeiro compromisso com Sistema de Gestão de Qualidade, sempre pautado na ética, no compromisso e na responsabilidade junto a empresa. Me ensinou que qualidade não é apenas cumprir o que a norma exige.',
+    image: helessandraImg,
   },
   {
-    author: 'Humberto Ribeiro',
-    company: 'Ancona Engenharia',
+    author: 'Juliana Aguiar',
+    role: 'Coordenadora de Qualidade',
+    company: 'Samid Transportes',
     quote:
-      'Parceria de 13 anos no segmento de habitações econômicas, focada em inovação e redução de custos.',
-  },
-  {
-    author: 'José Luiz Meireles',
-    company: 'Prime Construções',
-    quote:
-      'Boa interação entre produção e departamento de projetos, além da disponibilidade da equipe para estudos e inovações.',
-  },
-  {
-    author: 'Gisele Lisboa Talim',
-    company: 'MRV Engenharia',
-    quote:
-      'Recomendamos a empresa pelo dinamismo, rapidez na entrega dos projetos e qualidade dos serviços.',
-  },
-  {
-    author: 'Leonardo Lobato',
-    company: 'RKM Engenharia',
-    quote:
-      'A consultoria foi decisiva para as certificações ISO 9001:2015 e PBQP-H, com destaque para a eficiência técnica.',
-  },
-  {
-    author: 'Roberto Abreu',
-    company: 'Engenheiro Ambiental',
-    quote:
-      'Elogiamos a melhora no Sistema Integrado de Gestão e a experiência do Sr. Alexandre Prosdocimi.',
-  },
-  {
-    author: 'Lásaro Cotta',
-    company: 'Jolaz Transportes',
-    quote:
-      'Confiança na parceria de anos para a elaboração e manutenção do sistema de gestão da qualidade.',
+      'Construímos uma parceria sólida com o consultor e auditor Alexandre Prosdocime, que tem contribuído de forma consistente para o desenvolvimento e melhoria contínua do nosso Sistema de Gestão. A experiência, a objetividade e o comprometimento sempre fizeram a diferença nos resultados alcançados.',
+    image: julianaImg,
   },
 ];
